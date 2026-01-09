@@ -1,24 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fermion Code Sandbox Tester
+
+A custom front-end interface for testing code with [Fermion's coding sandbox](https://docs.fermion.app/coding-sandbox/introduction). This Next.js application provides a clean, modern interface for writing and executing code securely.
+
+## Features
+
+- **Multiple Language Support**: JavaScript, Python, Java, C++, Go, and Rust
+- **Monaco Editor**: Professional code editor with syntax highlighting
+- **Real-time Execution**: Execute code using Fermion's secure sandbox
+- **Clean UI**: Modern, responsive design with dark mode support
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd fermion-sandbox-tester
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Configure environment variables:
+Create a `.env.local` file in the root directory:
+```bash
+# Fermion API Configuration
+# Get your API key from Fermion Dashboard -> School Setting -> API Access
+FERMION_API_KEY=your_api_key_here
+```
+
+Get your API key from your Fermion Dashboard: **School Setting** → **API Access**. Learn more in the [Fermion documentation](https://docs.fermion.app/coding-sandbox/getting-started).
+
+4. Run the development server:
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
 ## Learn More
 
